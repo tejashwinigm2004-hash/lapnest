@@ -38,8 +38,8 @@ export default function Footer() {
     {/* Interactive logo: move the cursor to push particles, tap to scatter */}
     <FooterLogoField />
 
-    <div className="border-t border-white/15"><div className="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row items-center justify-between gap-3 text-xs">
-      <span>© {new Date().getFullYear()} All rights reserved.</span>
+    <div className="border-t border-white/15"><div className="max-w-7xl mx-auto px-4 py-5 flex flex-col items-center justify-center text-center gap-3 text-xs">
+      <span>© {new Date().getFullYear()} {biz.legalName || biz.name}. All rights reserved.{biz.gst && <> GSTIN: {biz.gst}</>}</span>
       <div className="flex flex-wrap justify-center gap-x-5 gap-y-1"><Link className="hover:text-white" to="/terms">Terms and Conditions</Link><Link className="hover:text-white" to="/privacy">Privacy Policy</Link><Link className="hover:text-white" to="/refund-policy">Refund and Cancellation Policy</Link></div></div></div>
   </footer>;
 }

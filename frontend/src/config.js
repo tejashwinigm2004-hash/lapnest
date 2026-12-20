@@ -1,7 +1,9 @@
 // Edit business details here. Placeholders are marked TODO.
 export const biz = {
   name: 'HyperLap Technologies', tagline: 'Business-grade laptops to rent or buy',
-  phone: '9632214760', whatsapp: '919632214760', email: 'hyperlap643@gmail.com',
+  legalName: 'HyperLap Technologies Pvt Ltd', // shown in the footer copyright line
+  gst: '29AAJCH1222K1ZJ',                    // GSTIN, shown in the footer
+  phone: '9632214760', whatsapp: '919632214760', email: 'support@hyperlaptechnologies.com',
   instagram: 'https://instagram.com/hyperlap_technologies',
   address: 'Hustlehub Tech Park, 36/5, Somasundarapalya, 27th Main Rd, Sector 2, HSR Layout, Bengaluru, Karnataka 560102',
   hours: 'Mon–Sat, 10 am – 7 pm',                       // TODO

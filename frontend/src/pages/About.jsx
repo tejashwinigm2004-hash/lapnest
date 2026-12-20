@@ -1,4 +1,4 @@
-import { ShieldCheck, Tag, Phone } from 'lucide-react'; import { biz } from '../config'; import Reveal from '../components/Reveal'; import WordReveal from '../components/WordReveal';
+import { ShieldCheck, Tag, Phone } from 'lucide-react'; import { biz } from '../config'; import Reveal from '../components/Reveal'; import WordReveal from '../components/WordReveal'; import VideoFrame from '../components/VideoFrame';
 
 // ===== EDIT: the "Who we are" text. Each line is one paragraph. =====
 const ABOUT = [
@@ -12,24 +12,16 @@ const ABOUT_CLOSING = 'HyperLap Technologies – Your Trusted Partner for IT Har
 // ===== EDIT: team members. Separate paragraphs in a bio with a blank line (\n\n). =====
 const TEAM = [
   {
-    name: 'Teja K H', role: 'Managing Director',
-    bio: 'Teja K H is a Managing Director of HyperLap Technologies and sets the direction of the business. The idea behind HyperLap Technologies is simple: students, startups and teams should be able to get a good laptop without paying full price.\n\nThat idea guides every decision, from which laptops are offered to how rent and prices are explained, so a customer always knows what they are getting.',
+    name: 'Teja K H', role: 'Director',
+    bio: 'Teja K H is a Director of HyperLap Technologies and sets the direction of the business. The idea behind HyperLap Technologies is simple: students, startups and teams should be able to get a good laptop without paying full price.\n\nThat idea guides every decision, from which laptops are offered to how rent and prices are explained, so a customer always knows what they are getting.',
   },
   {
-    name: 'Jeevan NL', role: 'Managing Director',
-    bio: 'Jeevan NL is a Managing Director of HyperLap Technologies and focuses on laptop quality. Every laptop is checked before it goes out, so what reaches the customer is ready to use from day one.\n\nWhether it is rented for a week or a month, or bought outright, the standard stays the same: a laptop that works the way it should.',
+    name: 'Jeevan NL', role: 'Director',
+    bio: 'Jeevan NL is a Director of HyperLap Technologies and focuses on laptop quality. Every laptop is checked before it goes out, so what reaches the customer is ready to use from day one.\n\nWhether it is rented for a week or a month, or bought outright, the standard stays the same: a laptop that works the way it should.',
   },
   {
-    name: 'Vasanth Reddy', role: 'Shareholder',
-    bio: 'Vasanth Reddy is a Shareholder of HyperLap Technologies and has backed the business from the start. He believes that companies of every size should be able to get dependable IT hardware and genuine software without a heavy upfront cost.\n\nHis focus is on growth that lasts: building partnerships with trusted technology providers and making sure HyperLap Technologies keeps its prices clear and its promises kept as it grows.',
-  },
-  {
-    name: 'Kalpana G', role: 'Shareholder',
-    bio: 'Kalpana G is a Shareholder of HyperLap Technologies and cares most about the long-term trust the company builds with its customers. For her, a good IT partner is one that is still reliable years after the first order.\n\nShe encourages the team to put service first: honest advice, quick answers and support that continues well after delivery.',
-  },
-  {
-    name: 'Gangothri V', role: 'Accounts',
-    bio: 'Gangothri V looks after accounts at HyperLap Technologies, keeping the numbers behind every order accurate and easy to follow.\n\nThat includes the invoices with GST details that customers download from their account, and the refundable security deposits collected when a laptop is rented and returned after it is checked.',
+    name: 'Kalpana G', role: 'Director',
+    bio: 'Kalpana G is a Director of HyperLap Technologies and cares most about the long-term trust the company builds with its customers. For her, a good IT partner is one that is still reliable years after the first order.\n\nShe encourages the team to put service first: honest advice, quick answers and support that continues well after delivery.',
   },
 ];
 
@@ -44,7 +36,7 @@ const initials = n => n.split(' ').filter(Boolean).map(w => w[0]).join('').slice
 export default function About() {
   return <>
     {/* Banner */}
-    <section className="relative overflow-hidden text-white" style={{ background: 'linear-gradient(120deg,var(--color-brand) 0%,#B93C0A 100%)' }}>
+    <section className="relative overflow-hidden text-white" style={{ background: 'linear-gradient(120deg,#D9480F 0%,#B93C0A 100%)' }}>
       <div aria-hidden="true" className="absolute -top-24 -right-16 w-80 h-80 rounded-full bg-white/10" />
       <div aria-hidden="true" className="absolute -bottom-32 left-1/3 w-96 h-96 rounded-full bg-white/10" />
       <div className="relative max-w-6xl mx-auto px-4 pt-16 pb-28 md:pt-24 md:pb-36">
@@ -52,7 +44,7 @@ export default function About() {
         <WordReveal as="h1" immediate text={`About ${biz.name}`} className="mt-4 text-4xl md:text-6xl font-bold leading-[1.1] !text-white" />
         {biz.tagline && <WordReveal as="p" immediate delay={500} text={biz.tagline} className="mt-4 text-lg md:text-xl opacity-90 max-w-xl" />}
       </div>
-      <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" className="absolute bottom-0 left-0 w-full h-12 md:h-20 block"><path d="M0 80V40C240 0 480 0 720 30S1200 70 1440 30V80Z" fill="#FAFAF9" /></svg>
+      <svg aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" className="absolute bottom-0 left-0 w-full h-12 md:h-20 block"><path d="M0 80V40C240 0 480 0 720 30S1200 70 1440 30V80Z" fill="#F4ECDF" /></svg>
     </section>
 
     {/* Intro */}
@@ -91,5 +83,8 @@ export default function About() {
         </div>
       </div>
     </section>
+
+    {/* Promo video */}
+    <section className="max-w-5xl mx-auto px-4 py-14"><Reveal><VideoFrame src="/videos/4-promo-website.mp4" label="HyperLap Technologies promo" /></Reveal></section>
   </>;
 }
